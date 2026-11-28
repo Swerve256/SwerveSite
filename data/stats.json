@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-11-28T00:16:53-06:00",
+  "generated_at": "2026-11-28T11:37:40-06:00",
   "latest_stream": {
-    "stream_id": 194,
-    "date": "2026-11-27",
-    "title": "ONE STEP AHEAD OF THE LAW! \ud83d\udea8 | GTA VI (Ep. 7)",
+    "stream_id": 195,
+    "date": "2026-11-28",
+    "title": "TYING UP LOOSE ENDS BEFORE THE BIG HEIST! \ud83d\udcb0 | GTA VI (Ep. 8)",
     "game": "",
-    "duration": "5h 15m",
-    "messages": 93,
-    "unique_chatters": 12,
-    "top_chatter": "BritneyDeniseSedano"
+    "duration": "2h 44m",
+    "messages": 63,
+    "unique_chatters": 10,
+    "top_chatter": "solomonsignet"
   },
   "streak_leaders": [
     {
       "username": "AMGthePedoKiller",
-      "streak": 56
+      "streak": 57
     },
     {
       "username": "Dipshitasaurus_Rex",
-      "streak": 30
+      "streak": 31
     },
     {
       "username": "jjpuddin",
@@ -25,6 +25,10 @@
     },
     {
       "username": "Catsanddogshavefun",
+      "streak": 4
+    },
+    {
+      "username": "solomonsignet",
       "streak": 4
     },
     {
@@ -36,30 +40,26 @@
       "streak": 3
     },
     {
-      "username": "solomonsignet",
-      "streak": 3
-    },
-    {
       "username": "lashonnakennybrew4847",
       "streak": 2
     },
     {
-      "username": "abdeslambenyadine855",
-      "streak": 1
+      "username": "moonlitshadow375",
+      "streak": 2
     },
     {
-      "username": "BritneyDeniseSedano",
-      "streak": 1
+      "username": "onebrickatatime7",
+      "streak": 2
     }
   ],
   "attendance_leaders": [
     {
       "username": "AMGthePedoKiller",
-      "streams": 164
+      "streams": 165
     },
     {
       "username": "Dipshitasaurus_Rex",
-      "streams": 120
+      "streams": 121
     },
     {
       "username": "lashonnakennybrew4847",
@@ -71,7 +71,7 @@
     },
     {
       "username": "solomonsignet",
-      "streams": 90
+      "streams": 91
     },
     {
       "username": "AliKhan-AK9",
@@ -83,7 +83,7 @@
     },
     {
       "username": "moonlitshadow375",
-      "streams": 84
+      "streams": 85
     },
     {
       "username": "Catsanddogshavefun",
@@ -138,44 +138,44 @@
   ],
   "top_chatters": [
     {
-      "username": "BritneyDeniseSedano",
-      "messages": 34
-    },
-    {
-      "username": "JAYDONDO",
-      "messages": 14
-    },
-    {
       "username": "solomonsignet",
+      "messages": 20
+    },
+    {
+      "username": "moonlitshadow375",
+      "messages": 12
+    },
+    {
+      "username": "AMGthePedoKiller",
       "messages": 10
     },
     {
-      "username": "TheKRtika",
-      "messages": 8
+      "username": "Paleblood1965",
+      "messages": 7
     },
     {
-      "username": "jjpuddin",
-      "messages": 6
-    },
-    {
-      "username": "lashonnakennybrew4847",
+      "username": "Dipshitasaurus_Rex",
       "messages": 5
     },
     {
-      "username": "EeveeMW2",
-      "messages": 4
+      "username": "onebrickatatime7",
+      "messages": 3
     },
     {
-      "username": "abdeslambenyadine855",
+      "username": "BonzyFredos-k2k4v",
       "messages": 2
     },
     {
-      "username": "Logicallyfaded",
+      "username": "mkki3d15x",
       "messages": 2
+    },
+    {
+      "username": "Yamama-lbm",
+      "messages": 1
     },
     {
       "username": "ZacharyGoff-w6d",
-      "messages": 2
+      "messages": 1
     }
   ],
   "all_time_chatters": [
@@ -185,11 +185,11 @@
     },
     {
       "username": "Dipshitasaurus_Rex",
-      "messages": 2681
+      "messages": 2686
     },
     {
       "username": "AMGthePedoKiller",
-      "messages": 2373
+      "messages": 2383
     },
     {
       "username": "lashonnakennybrew4847",
@@ -197,7 +197,7 @@
     },
     {
       "username": "solomonsignet",
-      "messages": 1739
+      "messages": 1759
     },
     {
       "username": "Catsanddogshavefun",
@@ -205,7 +205,7 @@
     },
     {
       "username": "moonlitshadow375",
-      "messages": 1530
+      "messages": 1542
     },
     {
       "username": "JAYDONDO",
@@ -221,9 +221,9 @@
     }
   ],
   "all_time": {
-    "validated_streams": 184,
-    "total_streams": 194,
-    "total_messages": 35525,
-    "unique_chatters": 562
+    "validated_streams": 185,
+    "total_streams": 195,
+    "total_messages": 35588,
+    "unique_chatters": 564
   }
 }
