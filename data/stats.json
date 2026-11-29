@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-28T11:37:40-06:00",
+  "generated_at": "2026-11-29T00:27:26-06:00",
   "latest_stream": {
-    "stream_id": 195,
+    "stream_id": 196,
     "date": "2026-11-28",
-    "title": "TYING UP LOOSE ENDS BEFORE THE BIG HEIST! \ud83d\udcb0 | GTA VI (Ep. 8)",
+    "title": "THE BIG HEIST IS FINALLY HERE! \ud83d\udcb0 | GTA VI (Ep. 9)",
     "game": "",
-    "duration": "2h 44m",
-    "messages": 63,
-    "unique_chatters": 10,
-    "top_chatter": "solomonsignet"
+    "duration": "2h 21m",
+    "messages": 119,
+    "unique_chatters": 6,
+    "top_chatter": "EeveeMW2"
   },
   "streak_leaders": [
     {
@@ -21,26 +21,18 @@
     },
     {
       "username": "jjpuddin",
-      "streak": 5
+      "streak": 6
     },
     {
       "username": "Catsanddogshavefun",
-      "streak": 4
+      "streak": 5
     },
     {
       "username": "solomonsignet",
       "streak": 4
     },
     {
-      "username": "StonebornHQ",
-      "streak": 4
-    },
-    {
-      "username": "SharkySharkz1",
-      "streak": 3
-    },
-    {
-      "username": "lashonnakennybrew4847",
+      "username": "EeveeMW2",
       "streak": 2
     },
     {
@@ -50,12 +42,20 @@
     {
       "username": "onebrickatatime7",
       "streak": 2
+    },
+    {
+      "username": "ZacharyGoff-w6d",
+      "streak": 2
+    },
+    {
+      "username": "BonzyFredos-k2k4v",
+      "streak": 1
     }
   ],
   "attendance_leaders": [
     {
       "username": "AMGthePedoKiller",
-      "streams": 165
+      "streams": 166
     },
     {
       "username": "Dipshitasaurus_Rex",
@@ -83,11 +83,11 @@
     },
     {
       "username": "moonlitshadow375",
-      "streams": 85
+      "streams": 86
     },
     {
       "username": "Catsanddogshavefun",
-      "streams": 83
+      "streams": 84
     },
     {
       "username": "StonebornHQ",
@@ -138,44 +138,28 @@
   ],
   "top_chatters": [
     {
-      "username": "solomonsignet",
-      "messages": 20
+      "username": "EeveeMW2",
+      "messages": 33
+    },
+    {
+      "username": "Catsanddogshavefun",
+      "messages": 31
+    },
+    {
+      "username": "JasonANDLucia194",
+      "messages": 29
+    },
+    {
+      "username": "jjpuddin",
+      "messages": 18
     },
     {
       "username": "moonlitshadow375",
-      "messages": 12
-    },
-    {
-      "username": "AMGthePedoKiller",
-      "messages": 10
-    },
-    {
-      "username": "Paleblood1965",
-      "messages": 7
-    },
-    {
-      "username": "Dipshitasaurus_Rex",
       "messages": 5
     },
     {
-      "username": "onebrickatatime7",
+      "username": "AMGthePedoKiller",
       "messages": 3
-    },
-    {
-      "username": "BonzyFredos-k2k4v",
-      "messages": 2
-    },
-    {
-      "username": "mkki3d15x",
-      "messages": 2
-    },
-    {
-      "username": "Yamama-lbm",
-      "messages": 1
-    },
-    {
-      "username": "ZacharyGoff-w6d",
-      "messages": 1
     }
   ],
   "all_time_chatters": [
@@ -189,7 +173,7 @@
     },
     {
       "username": "AMGthePedoKiller",
-      "messages": 2383
+      "messages": 2386
     },
     {
       "username": "lashonnakennybrew4847",
@@ -201,19 +185,19 @@
     },
     {
       "username": "Catsanddogshavefun",
-      "messages": 1713
+      "messages": 1744
     },
     {
       "username": "moonlitshadow375",
-      "messages": 1542
+      "messages": 1547
+    },
+    {
+      "username": "EeveeMW2",
+      "messages": 1406
     },
     {
       "username": "JAYDONDO",
       "messages": 1404
-    },
-    {
-      "username": "EeveeMW2",
-      "messages": 1373
     },
     {
       "username": "AliKhan-AK9",
@@ -221,9 +205,9 @@
     }
   ],
   "all_time": {
-    "validated_streams": 185,
-    "total_streams": 195,
-    "total_messages": 35588,
-    "unique_chatters": 564
+    "validated_streams": 186,
+    "total_streams": 196,
+    "total_messages": 35707,
+    "unique_chatters": 565
   }
 }
