@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-11-30T21:41:24-06:00",
+  "generated_at": "2026-12-01T21:37:57-06:00",
   "latest_stream": {
-    "stream_id": 198,
-    "date": "2026-11-30",
-    "title": "WHAT'S ON THIS HARD DRIVE?! \ud83d\udcbb | GTA VI (Ep. 10)",
+    "stream_id": 199,
+    "date": "2026-12-01",
+    "title": "VICE CITY CAN'T CATCH A BREAK! \ud83d\udc80 | GTA VI (Ep. 11)",
     "game": "",
-    "duration": "3h 26m",
-    "messages": 128,
-    "unique_chatters": 13,
+    "duration": "2h 34m",
+    "messages": 211,
+    "unique_chatters": 15,
     "top_chatter": "SharkySharkz1"
   },
   "streak_leaders": [
     {
       "username": "AMGthePedoKiller",
-      "streak": 59
+      "streak": 60
     },
     {
       "username": "Dipshitasaurus_Rex",
-      "streak": 33
+      "streak": 34
     },
     {
       "username": "jjpuddin",
-      "streak": 8
+      "streak": 9
     },
     {
       "username": "solomonsignet",
@@ -29,10 +29,14 @@
     },
     {
       "username": "EeveeMW2",
-      "streak": 4
+      "streak": 5
     },
     {
-      "username": "moonlitshadow375",
+      "username": "SharkySharkz1",
+      "streak": 3
+    },
+    {
+      "username": "StonebornHQ",
       "streak": 3
     },
     {
@@ -40,26 +44,22 @@
       "streak": 2
     },
     {
-      "username": "SharkySharkz1",
-      "streak": 2
-    },
-    {
-      "username": "StonebornHQ",
-      "streak": 2
-    },
-    {
       "username": "AlastorCrownGK",
+      "streak": 1
+    },
+    {
+      "username": "AliKhan-AK9",
       "streak": 1
     }
   ],
   "attendance_leaders": [
     {
       "username": "AMGthePedoKiller",
-      "streams": 168
+      "streams": 169
     },
     {
       "username": "Dipshitasaurus_Rex",
-      "streams": 123
+      "streams": 124
     },
     {
       "username": "lashonnakennybrew4847",
@@ -74,16 +74,16 @@
       "streams": 93
     },
     {
-      "username": "LordBlazeWolf5285",
-      "streams": 87
-    },
-    {
       "username": "moonlitshadow375",
-      "streams": 87
+      "streams": 88
     },
     {
       "username": "AliKhan-AK9",
-      "streams": 86
+      "streams": 87
+    },
+    {
+      "username": "LordBlazeWolf5285",
+      "streams": 87
     },
     {
       "username": "Catsanddogshavefun",
@@ -91,7 +91,7 @@
     },
     {
       "username": "StonebornHQ",
-      "streams": 79
+      "streams": 80
     }
   ],
   "watchtime_leaders": [
@@ -139,49 +139,49 @@
   "top_chatters": [
     {
       "username": "SharkySharkz1",
-      "messages": 26
+      "messages": 52
+    },
+    {
+      "username": "fifigameplays4935",
+      "messages": 48
+    },
+    {
+      "username": "moonlitshadow375",
+      "messages": 34
     },
     {
       "username": "Dipshitasaurus_Rex",
-      "messages": 22
+      "messages": 32
+    },
+    {
+      "username": "AliKhan-AK9",
+      "messages": 9
     },
     {
       "username": "EeveeMW2",
-      "messages": 22
-    },
-    {
-      "username": "jjpuddin",
-      "messages": 18
-    },
-    {
-      "username": "AMGthePedoKiller",
-      "messages": 10
-    },
-    {
-      "username": "solomonsignet",
       "messages": 8
     },
     {
-      "username": "Gaming-wit-Icy985",
-      "messages": 6
+      "username": "jjpuddin",
+      "messages": 8
     },
     {
-      "username": "Paleblood1965",
-      "messages": 6
+      "username": "AMGthePedoKiller",
+      "messages": 5
     },
     {
-      "username": "lashonnakennybrew4847",
-      "messages": 4
+      "username": "MuazterMind",
+      "messages": 5
     },
     {
-      "username": "AVIATIONGEEK-KBNA",
-      "messages": 2
+      "username": "StonebornHQ",
+      "messages": 5
     }
   ],
   "all_time_chatters": [
     {
       "username": "Dipshitasaurus_Rex",
-      "messages": 2724
+      "messages": 2756
     },
     {
       "username": "LordBlazeWolf5285",
@@ -189,7 +189,7 @@
     },
     {
       "username": "AMGthePedoKiller",
-      "messages": 2406
+      "messages": 2411
     },
     {
       "username": "lashonnakennybrew4847",
@@ -205,11 +205,11 @@
     },
     {
       "username": "moonlitshadow375",
-      "messages": 1548
+      "messages": 1582
     },
     {
       "username": "EeveeMW2",
-      "messages": 1460
+      "messages": 1468
     },
     {
       "username": "JAYDONDO",
@@ -217,13 +217,13 @@
     },
     {
       "username": "AliKhan-AK9",
-      "messages": 1173
+      "messages": 1182
     }
   ],
   "all_time": {
-    "validated_streams": 188,
-    "total_streams": 198,
-    "total_messages": 36061,
-    "unique_chatters": 569
+    "validated_streams": 189,
+    "total_streams": 199,
+    "total_messages": 36271,
+    "unique_chatters": 575
   }
 }
