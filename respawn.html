@@ -8,6 +8,23 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/swerve.css">
   <link rel="stylesheet" href="css/brand-v2.css">
+  <style>
+    .rr-hero-cta { margin-top: 1.25rem; }
+    #watch { scroll-margin-top: 5rem; }
+    .rr-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%, 260px),1fr)); gap: 1.25rem; }
+    .rr-card { overflow: hidden; min-width: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 18px; }
+    .rr-card-wide { display: grid; grid-template-columns: 1.2fr 1fr; align-items: center; }
+    .rr-thumb { display: grid; place-items: center; position: relative; aspect-ratio: 16/9; overflow: hidden; background: #171719; }
+    .rr-thumb img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .rr-play { position: relative; display: grid; place-items: center; width: 3.25rem; height: 3.25rem; background: #a70b15; color: white; border: 2px solid white; border-radius: 50%; }
+    .rr-thumb:hover .rr-play { background: #c4111e; }
+    .rr-card-copy { padding: clamp(1.1rem, 3vw, 2.2rem); }
+    .rr-card-copy h3 { margin: .5rem 0; }
+    .rr-card-copy p:not(.card-kicker) { color: var(--muted); margin-bottom: 1rem; }
+    .rr-card a:focus-visible, .rr-hero-cta:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+    .rr-card .rr-thumb:focus-visible { outline-offset: -5px; }
+    @media (max-width: 720px) { .rr-card-wide { grid-template-columns: 1fr; } }
+  </style>
 </head>
 <body>
 <header class="site-header">
@@ -21,9 +38,96 @@
     <div class="container respawn-hero-copy">
       <p class="eyebrow">ANGRY & SWERVE // RESPAWN ROOM</p>
       <h1>PULL UP.<br>SPEAK UP.</h1>
-      <p>The live conversation side of Swerve256 — gaming news, guests, opinions, stories and whatever the room gets into.</p>
+      <p>Hosted by Swerve and Angry Man Gaming (AMG). Gaming news, guests, opinions, stories and whatever the room gets into.</p>
+      <a class="button rr-hero-cta" href="#watch">Watch the show</a>
     </div>
   </section>
+
+  <section class="section" id="watch" aria-labelledby="rr-featured"><div class="container">
+    <div class="section-heading"><p class="eyebrow">FULL REPLAY</p><h2 id="rr-featured">Featured episode</h2></div>
+      <article class="rr-card rr-card-wide">
+        <a class="rr-thumb" href="https://www.youtube.com/watch?v=RKqXd8cMeWI" aria-label="Watch SolomonSignet returns on YouTube">
+          <img src="https://i.ytimg.com/vi/RKqXd8cMeWI/hqdefault.jpg" width="480" height="360" alt="" loading="eager" decoding="async">
+          <span class="rr-play" aria-hidden="true">▶</span>
+        </a>
+        <div class="rr-card-copy">
+          <p class="card-kicker">EPISODE 5 · NOV 7, 2026</p>
+          <h3>SolomonSignet returns</h3>
+          <p>Swerve and AMG welcome SolomonSignet back to the room.</p>
+          <a class="button button-small" href="https://www.youtube.com/watch?v=RKqXd8cMeWI" aria-label="Watch SolomonSignet returns on YouTube">Watch episode</a>
+        </div>
+      </article>
+  </div></section>
+
+  <section class="section section-dark" aria-labelledby="rr-specials"><div class="container">
+    <div class="section-heading"><p class="eyebrow">BEYOND THE SHOW</p><h2 id="rr-specials">Highlights &amp; Specials</h2></div>
+      <article class="rr-card rr-card-wide">
+        <a class="rr-thumb" href="https://www.youtube.com/watch?v=QU3snJQ2fdI" aria-label="Watch The Spicy Wing Challenge on YouTube">
+          <img src="https://i.ytimg.com/vi/QU3snJQ2fdI/hqdefault.jpg" width="480" height="360" alt="" loading="lazy" decoding="async">
+          <span class="rr-play" aria-hidden="true">▶</span>
+        </a>
+        <div class="rr-card-copy">
+          <p class="card-kicker">SPECIAL · MAY 22, 2026</p>
+          <h3>The Spicy Wing Challenge</h3>
+          <p>Ten wings, ten sauces. Swerve and AMG take on the heat, with Mr. Lark hosting.</p>
+          <a class="button button-small" href="https://www.youtube.com/watch?v=QU3snJQ2fdI" aria-label="Watch The Spicy Wing Challenge on YouTube">Watch the challenge</a>
+        </div>
+      </article>
+  </div></section>
+
+  <section class="section" aria-labelledby="rr-archive"><div class="container">
+    <div class="section-heading"><p class="eyebrow">THE BACK CATALOG</p><h2 id="rr-archive">Episode archive</h2></div>
+    <div class="rr-grid">
+      <article class="rr-card">
+        <a class="rr-thumb" href="https://www.youtube.com/watch?v=iyGi-lDgOxg" aria-label="Watch Gaming, culture, AI &amp; Wolverine on YouTube">
+          <img src="https://i.ytimg.com/vi/iyGi-lDgOxg/hqdefault.jpg" width="480" height="360" alt="" loading="lazy" decoding="async">
+          <span class="rr-play" aria-hidden="true">▶</span>
+        </a>
+        <div class="rr-card-copy">
+          <p class="card-kicker">EPISODE 4 · OCT 10, 2026</p>
+          <h3>Gaming, culture, AI &amp; Wolverine</h3>
+          <p>Gaming culture, creator talk, AI, and a look at Wolverine.</p>
+          <a class="button button-small" href="https://www.youtube.com/watch?v=iyGi-lDgOxg" aria-label="Watch Gaming, culture, AI &amp; Wolverine on YouTube">Watch episode</a>
+        </div>
+      </article>
+      <article class="rr-card">
+        <a class="rr-thumb" href="https://www.youtube.com/watch?v=quA_onfZwZw" aria-label="Watch Who is SolomonSignet? on YouTube">
+          <img src="https://i.ytimg.com/vi/quA_onfZwZw/hqdefault.jpg" width="480" height="360" alt="" loading="lazy" decoding="async">
+          <span class="rr-play" aria-hidden="true">▶</span>
+        </a>
+        <div class="rr-card-copy">
+          <p class="card-kicker">EPISODE 3 · SEP 4, 2026</p>
+          <h3>Who is SolomonSignet?</h3>
+          <p>Swerve and AMG sit down with SolomonSignet to talk about how his channel got started and where he wants to take it.</p>
+          <a class="button button-small" href="https://www.youtube.com/watch?v=quA_onfZwZw" aria-label="Watch Who is SolomonSignet? on YouTube">Watch episode</a>
+        </div>
+      </article>
+      <article class="rr-card">
+        <a class="rr-thumb" href="https://www.youtube.com/watch?v=wvN-dN-x4FM" aria-label="Watch Respawn Room, Episode 2 on YouTube">
+          <img src="https://i.ytimg.com/vi/wvN-dN-x4FM/hqdefault.jpg" width="480" height="360" alt="" loading="lazy" decoding="async">
+          <span class="rr-play" aria-hidden="true">▶</span>
+        </a>
+        <div class="rr-card-copy">
+          <p class="card-kicker">EPISODE 2 · AUG 22, 2026</p>
+          <h3>Respawn Room, Episode 2</h3>
+          <p>Full replay on Angry Man Gaming’s channel.</p>
+          <a class="button button-small" href="https://www.youtube.com/watch?v=wvN-dN-x4FM" aria-label="Watch Respawn Room, Episode 2 on YouTube">Watch episode on AMG</a>
+        </div>
+      </article>
+      <article class="rr-card">
+        <a class="rr-thumb" href="https://www.youtube.com/watch?v=7Lcvra9LFLg" aria-label="Watch Respawn Room, Episode 1 on YouTube">
+          <img src="https://i.ytimg.com/vi/7Lcvra9LFLg/hqdefault.jpg" width="480" height="360" alt="" loading="lazy" decoding="async">
+          <span class="rr-play" aria-hidden="true">▶</span>
+        </a>
+        <div class="rr-card-copy">
+          <p class="card-kicker">EPISODE 1 · JUL 24, 2026</p>
+          <h3>Respawn Room, Episode 1</h3>
+          <p>Catch up on the first episode on Angry Man Gaming’s channel.</p>
+          <a class="button button-small" href="https://www.youtube.com/watch?v=7Lcvra9LFLg" aria-label="Watch Respawn Room, Episode 1 on YouTube">Watch episode on AMG</a>
+        </div>
+      </article>
+    </div>
+  </div></section>
 
   <section class="section"><div class="container two-column">
     <div><p class="eyebrow">THE SHOW</p><h2>Not a press conference. A room.</h2><p class="large-copy">Respawn Room is built around the kind of conversations that happen after the game gets paused: what everybody is playing, what the industry is doing, what just happened on stream and which opinion is about to start an argument in chat.</p><p class="large-copy">Guests get more than a quick shout-out. The goal is to learn who they are, where their channel came from and what they want to build next.</p></div>
