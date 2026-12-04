@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catch up on Swerve256 streams, find your favorite moments, and check in with the crew.">
+  <title>The Swerve Replay | Swerve256</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/swerve.css">
+  <link rel="stylesheet" href="css/brand-v2.css">
+  <link rel="stylesheet" href="css/replay.css">
+</head>
+<body class="replay-site">
+  <a class="replay-skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Swerve256 home">
+      <img src="assets/swerve-logo.webp" alt="Swerve256 logo">
+      <span>SWERVE<span>256</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">MENU</button>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a class="active" aria-current="page" href="replay.html">Replay</a>
+      <a href="stats.html">Stats</a>
+      <a href="streams.html">Streams</a>
+      <a href="commands.html">Commands</a>
+      <a href="respawn.html">Respawn Room</a>
+      <a href="community.html">Community</a>
+      <a href="about.html">About</a>
+    </nav>
+    <a class="button button-small desktop-cta" href="https://www.youtube.com/@Swerve256" target="_blank" rel="noopener">Watch on YouTube</a>
+  </header>
+
+  <main id="main">
+    <section class="replay-library-hero">
+      <div class="container">
+        <p class="replay-kicker"><span></span> SWERVE256 / THE HIGHLIGHT REEL</p>
+        <h1>The Swerve <em>Replay.</em></h1>
+        <p class="replay-lead">Pick up the GTA VI run or skip straight to the good stuff.</p>
+        <a class="replay-text" href="#clipHeading">Find a clip ↓</a>
+      </div>
+    </section>
+    <section class="replay-section container" aria-labelledby="episodesHeading">
+      <div class="replay-heading"><div><p class="replay-kicker">CATCH UP IN ORDER</p><h2 id="episodesHeading">The GTA VI run.</h2></div><a class="replay-text" href="https://www.youtube.com/@Swerve256/streams">All streams on YouTube →</a></div>
+      <ol class="replay-episodes" id="replayEpisodes"></ol>
+      <noscript><p><a class="replay-text" href="https://www.youtube.com/@Swerve256/streams">Browse the full episode list on YouTube →</a></p></noscript>
+    </section>
+    <section class="replay-section container" aria-labelledby="clipHeading">
+      <div class="replay-heading"><div><p class="replay-kicker">WORTH THE REWATCH</p><h2 id="clipHeading">Find a moment.</h2></div><a class="replay-text" href="https://www.youtube.com/@Swerve256/shorts">All Shorts on YouTube →</a></div>
+      <div class="replay-filters" id="replayControls" hidden>
+        <label>Search clips <input id="replaySearch" type="search" placeholder="Try Bloodborne" maxlength="100"></label>
+        <label>Category <select id="replayCategory"><option value="">All categories</option><option value="first-try">First Try</option><option value="chaos">Stream Chaos</option><option value="challenges">Challenge Runs</option></select></label>
+        <label class="replay-check"><input id="replaySpoilers" type="checkbox" checked> Hide outcome spoilers</label>
+      </div>
+      <p class="replay-muted" id="replayCount" role="status"></p>
+      <div class="replay-card-grid" id="replayClips"></div>
+      <noscript><p><a class="replay-text" href="https://www.youtube.com/@Swerve256/shorts">Browse Shorts on YouTube →</a></p></noscript>
+    </section>
+    <section class="replay-section replay-crew">
+      <div class="container replay-heading"><div><p class="replay-kicker">THE OTHER SIDE OF SWERVE256</p><h2>Pull up to the Respawn Room.</h2></div><a class="replay-text" href="respawn.html">Explore the show →</a></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand"><strong>SWERVE<span>256</span></strong><p>Hard games. Good people. Let it ride.</p></div>
+      <div class="footer-links"><a href="replay.html">Replay</a><a href="stats.html">Stats</a><a href="streams.html">Streams</a><a href="commands.html">Commands</a><a href="respawn.html">Respawn Room</a><a href="community.html">Community</a><a href="about.html">About</a></div>
+      <div class="footer-copy">© <span id="year"></span> Swerve256</div>
+    </div>
+  </footer>
+
+  <script src="js/site.js"></script>
+  <script src="js/replay.js"></script>
+</body>
+</html>

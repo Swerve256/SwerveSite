@@ -1,0 +1,23 @@
+{
+  "featured": {
+    "series": "GTA VI",
+    "episode": "Episode 12",
+    "title": "The VCIA Takedown",
+    "recap": "Vice City is heating up. Catch up with the latest chapter in the GTA VI run as we juggle side missions and take on the VCIA.",
+    "id": "xGzetDVS1Io"
+  },
+  "episodes": [
+    { "episode": "Episode 11", "title": "Vice City Can't Catch a Break", "id": "YDnNsp0RplM" },
+    { "episode": "Episode 10", "title": "What's on This Hard Drive?", "id": "YMaaDZndCIc" },
+    { "episode": "Episode 9", "title": "The Big Heist", "id": "YdcGqwks6vw" }
+  ],
+  "clips": [
+    { "id": "EpxdryYVric", "title": "Minotaur. Hard Mode. First Try.", "category": "first-try", "series": "Boss fights", "spoiler": true },
+    { "id": "6SpO4O2ExZw", "title": "Launched Into Space", "category": "chaos", "series": "Phantom Blade Zero", "spoiler": false },
+    { "id": "gQloEdTDXwk", "title": "Ludwig Didn’t Kill Me. Chat Did.", "category": "chaos", "series": "Bloodborne", "spoiler": false },
+    { "id": "tu2DRLNFRbA", "title": "Dragon Emperor: First Try", "category": "first-try", "series": "Wuchang: Fallen Feathers", "spoiler": true },
+    { "id": "mnAI4AdCEi4", "title": "The Nameless King at Level 1", "category": "challenges", "series": "Dark Souls III", "spoiler": true },
+    { "id": "bCIZDNAldOU", "title": "Full Stall and Spin Recovery", "category": "challenges", "series": "Microsoft Flight Simulator", "spoiler": false },
+    { "id": "2J1SrnDmnH4", "title": "First Time Fighting Takezo", "category": "chaos", "series": "Ghost of Yōtei", "spoiler": false }
+  ]
+}

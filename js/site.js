@@ -32,6 +32,16 @@ if (toggle && nav) {
 }
 
 const footerLinks = document.querySelector('.footer-links');
+for (const links of [nav, footerLinks]) {
+  if (!links || links.querySelector('a[href="replay.html"]')) continue;
+  const replayLink = document.createElement('a');
+  replayLink.href = 'replay.html';
+  replayLink.textContent = 'Replay';
+  const statsLink = links.querySelector('a[href="stats.html"]');
+  if (statsLink) links.insertBefore(replayLink, statsLink);
+  else links.appendChild(replayLink);
+}
+
 if (footerLinks && !footerLinks.querySelector('a[href="music.html"]')) {
   const musicFooterLink = document.createElement('a');
   musicFooterLink.href = 'music.html';
