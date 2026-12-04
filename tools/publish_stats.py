@@ -159,7 +159,7 @@ def save_state(path, state):
         Path(name).unlink(missing_ok=True)
 
 
-def run(stage, args, cwd, timeout=35):
+def run(stage, args, cwd, timeout=35, *, optional_config=False):
     env = dict(os.environ, GIT_TERMINAL_PROMPT="0", GCM_INTERACTIVE="never")
     # A parent-provided Git index/worktree must never redirect writes to a live checkout.
     for key in list(env):
@@ -174,6 +174,8 @@ def run(stage, args, cwd, timeout=35):
         raise PublishError("timeout", f"{stage} timed out; retry after checking connectivity.") from None
     except OSError:
         raise PublishError("launch_failed", f"Could not launch {stage}; check local dependencies.") from None
+    if optional_config and result.returncode == 1 and not result.stdout and not result.stderr:
+        return ""
     if result.returncode:
         details = result.stderr.lower() + result.stdout.lower()
         if (result.returncode & 0xFFFFFFFF) == 0xC000013A:
@@ -210,7 +212,27 @@ def may_replace(before, after):
             stamp(after["generated_at"]) > stamp(before["generated_at"]))
 
 
-def publish(pending, remote, branch, work_root, step):
+def git_commit_config(git, source):
+    """Reuse the source checkout's author settings, without changing global config."""
+    if source is None:
+        return []
+    args = []
+    for key in ("user.name", "user.email"):
+        value = run("commit identity", [git, "config", "--get", key], source, optional_config=True)
+        checked(bool(value), "git_identity", "The source checkout has no configured Git author identity.")
+        args.extend(("-c", f"{key}={value}"))
+    signing = run("commit signing", [git, "config", "--bool", "--get", "commit.gpgsign"],
+                  source, optional_config=True)
+    if signing == "true":
+        args.extend(("-c", "commit.gpgsign=true"))
+        for key in ("user.signingkey", "gpg.format"):
+            value = run("commit signing", [git, "config", "--get", key], source, optional_config=True)
+            if value:
+                args.extend(("-c", f"{key}={value}"))
+    return args
+
+
+def publish(pending, remote, branch, work_root, step, identity_source):
     git = resolve_git()
     with tempfile.TemporaryDirectory(prefix="clone-", dir=work_root) as scratch:
         root = Path(scratch)
@@ -228,7 +250,8 @@ def publish(pending, remote, branch, work_root, step):
         run("stage", [git, "add", "--", SNAPSHOT], clone)
         changed = run("verify-index", [git, "diff", "--cached", "--name-only"], clone)
         checked(changed == SNAPSHOT, "unexpected_diff", "Refusing to commit anything other than stats.json.")
-        run("commit", [git, "commit", "-m",
+        identity_config = git_commit_config(git, identity_source)
+        run("commit", [git, *identity_config, "commit", "-m",
                        f"Publish validated stream stats #{pending['latest_stream']['stream_id']}",
                        "--", SNAPSHOT], clone)
         head = run("read-head", [git, "rev-parse", "HEAD"], clone)
@@ -238,7 +261,7 @@ def publish(pending, remote, branch, work_root, step):
 
 
 def execute(folder, mode="build", *, remote=UPSTREAM, branch="main",
-            build=None, recovery=None, stream_id=None, expected_sha=None):
+            build=None, recovery=None, stream_id=None, expected_sha=None, identity_source=None):
     folder.mkdir(mode=0o700, parents=True, exist_ok=True)
     path = folder / "state.json"
     with writer_lock(folder / "publisher.lock"):
@@ -275,7 +298,7 @@ def execute(folder, mode="build", *, remote=UPSTREAM, branch="main",
             pending = state["pending"]
             if pending is None:
                 return "no_pending"
-            result, commit, published = publish(pending, remote, branch, folder, step)
+            result, commit, published = publish(pending, remote, branch, folder, step, identity_source)
             past = state["last_success"]
             if result == "pushed" or not past or past.get("digest") != content_digest(published):
                 state["last_success"] = {**describe(published), "confirmed_at": now(),
@@ -341,7 +364,7 @@ def main():
                       "--output", str(output)], ROOT)
     result = execute(folder, "queue" if args.queue_verified else "retry" if args.retry else "build",
                      branch=branch, build=build, recovery=args.queue_verified,
-                     stream_id=args.stream_id, expected_sha=args.sha256)
+                     stream_id=args.stream_id, expected_sha=args.sha256, identity_source=ROOT)
     print("Website stats publisher: " + result)
 
 

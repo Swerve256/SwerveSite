@@ -174,6 +174,22 @@ class PublisherTest(unittest.TestCase):
         self.assertEqual(pub.execute(self.state, build=build, remote=str(self.remote)), "pushed")
         self.assertEqual(self.git(self.manual, "status", "--porcelain"), self.dirty)
 
+    def test_uses_checkout_local_git_identity_without_touching_global_config(self):
+        self.queue()
+        self.git(self.manual, "config", "--local", "user.name", "Approved Test Identity")
+        self.git(self.manual, "config", "--local", "user.email", "local-fixture@example.invalid")
+        names = ("GIT_AUTHOR_NAME", "GIT_AUTHOR_EMAIL", "GIT_COMMITTER_NAME",
+                 "GIT_COMMITTER_EMAIL")
+        with patch.dict(os.environ):
+            for name in names:
+                os.environ.pop(name, None)
+            result = pub.execute(self.state, "retry", remote=str(self.remote),
+                                 identity_source=self.manual)
+        self.assertEqual(result, "pushed")
+        self.assertEqual(self.git(self.remote, "log", "-1", "--format=%ae"),
+                         "local-fixture@example.invalid")
+        self.assertEqual(self.git(self.manual, "status", "--porcelain"), self.dirty)
+
     def test_two_writers_cannot_enter_same_lock(self):
         self.state.mkdir()
         with pub.writer_lock(self.state / "publisher.lock"):

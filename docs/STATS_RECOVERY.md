@@ -15,7 +15,7 @@ py tools/publish_stats.py --retry
 - **Retry** sends only the saved pending snapshot. It does not rebuild stats or connect to MySQL. If the remote already contains the same stats, it records that outcome without another commit. A newer or ambiguous remote snapshot is never overwritten.
 - With no options, the existing validation helper calls the same entry point. It builds the latest cumulative validated release and queues it before cloning/committing/pushing. Only a newer snapshot can supersede a different pending snapshot in this normal flow. If a build fails before queuing, use the publisher without options to rebuild validated stats; no revalidation is required.
 - The state file and lock are under the operator's local application data, scoped by target branch. Keep this state outside Git. Do not delete pending state simply because an operation was interrupted. Do not run two publisher versions at once.
-- The production destination is the existing GitHub repository, `main` by default. The publisher needs the same Git identity and noninteractive Git Credential Manager sign-in as the operator uses. Confirm identity/signing and access in the approved runtime before enabling. A normal non-force push protects concurrent changes.
+- The production destination is the existing GitHub repository, `main` by default. The publisher reads the operator checkout’s configured Git name and email for the disposable clone without changing global settings. A configured signing requirement still applies. Confirm noninteractive Git Credential Manager push access in the approved runtime before enabling. A normal non-force push protects concurrent changes.
 
 ## Recover an already generated snapshot
 
