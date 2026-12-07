@@ -64,6 +64,7 @@
 .replay-filters input:not([type=checkbox]), .replay-filters select { width: 100%; min-height: 44px; padding: 8px 10px; border-radius: 6px; border: 1px solid #66666e; color: var(--text); background: #141418; font: inherit; color-scheme: dark; font-size: 16px; }
 .replay-filters .replay-check { display: flex; align-items: center; min-height: 44px; gap: 9px; }
 .replay-check input { width: 18px; height: 18px; accent-color: #df1721; }
+@media (width > 900px) { .replay-site .home-nav { flex-wrap: wrap; row-gap: 8px; } }
 @media (max-width: 1100px) { .replay-site .site-nav { gap: 12px; } }
 @media (max-width: 900px) { .replay-card-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
 @media (max-width: 690px) {
