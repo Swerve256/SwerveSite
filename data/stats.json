@@ -1,31 +1,27 @@
 {
-  "generated_at": "2026-12-13T19:11:52-06:00",
+  "generated_at": "2026-12-14T21:14:06-06:00",
   "latest_stream": {
-    "stream_id": 211,
-    "date": "2026-12-13",
-    "title": "MOHG IS DOWN! THE REAL NIGHTMARE BEGINS! \ud83d\udc80 | Elden Ring DLC Level 1 (Ep. 3)",
+    "stream_id": 212,
+    "date": "2026-12-14",
+    "title": "THE ROAD TO MESSMER! WE FEAR NOTHING! \ud83d\udc80 | Elden Ring DLC Level 1 (Ep. 4)",
     "game": "",
-    "duration": "4h 15m",
-    "messages": 422,
-    "unique_chatters": 22,
-    "top_chatter": "SharkySharkz1"
+    "duration": "2h 17m",
+    "messages": 213,
+    "unique_chatters": 16,
+    "top_chatter": "TheFrogNationCEO"
   },
   "streak_leaders": [
     {
       "username": "AMGthePedoKiller",
-      "streak": 69
+      "streak": 70
     },
     {
       "username": "Catsanddogshavefun",
-      "streak": 9
-    },
-    {
-      "username": "moonlitshadow375",
-      "streak": 7
+      "streak": 10
     },
     {
       "username": "StonebornHQ",
-      "streak": 5
+      "streak": 6
     },
     {
       "username": "SharkySharkz1",
@@ -33,33 +29,37 @@
     },
     {
       "username": "solomonsignet",
-      "streak": 3
-    },
-    {
-      "username": "aappi6972",
-      "streak": 1
+      "streak": 4
     },
     {
       "username": "Dipshitasaurus_Rex",
-      "streak": 1
-    },
-    {
-      "username": "Doink50",
-      "streak": 1
+      "streak": 2
     },
     {
       "username": "EeveeMW2",
-      "streak": 1
+      "streak": 2
+    },
+    {
+      "username": "MissCOZ-Chill",
+      "streak": 2
+    },
+    {
+      "username": "MolestedByMyCoach",
+      "streak": 2
+    },
+    {
+      "username": "Paleblood1965",
+      "streak": 2
     }
   ],
   "attendance_leaders": [
     {
       "username": "AMGthePedoKiller",
-      "streams": 179
+      "streams": 180
     },
     {
       "username": "Dipshitasaurus_Rex",
-      "streams": 132
+      "streams": 133
     },
     {
       "username": "lashonnakennybrew4847",
@@ -67,7 +67,7 @@
     },
     {
       "username": "solomonsignet",
-      "streams": 101
+      "streams": 102
     },
     {
       "username": "vinitovincenzo",
@@ -79,7 +79,7 @@
     },
     {
       "username": "Catsanddogshavefun",
-      "streams": 94
+      "streams": 95
     },
     {
       "username": "AliKhan-AK9",
@@ -91,7 +91,7 @@
     },
     {
       "username": "StonebornHQ",
-      "streams": 87
+      "streams": 88
     }
   ],
   "watchtime_leaders": [
@@ -138,50 +138,50 @@
   ],
   "top_chatters": [
     {
-      "username": "SharkySharkz1",
-      "messages": 143
-    },
-    {
-      "username": "solomonsignet",
-      "messages": 70
+      "username": "TheFrogNationCEO",
+      "messages": 49
     },
     {
       "username": "Catsanddogshavefun",
-      "messages": 45
+      "messages": 36
     },
     {
-      "username": "StonebornHQ",
-      "messages": 29
-    },
-    {
-      "username": "EeveeMW2",
-      "messages": 26
-    },
-    {
-      "username": "ShajuoX",
-      "messages": 17
+      "username": "solomonsignet",
+      "messages": 35
     },
     {
       "username": "AMGthePedoKiller",
+      "messages": 25
+    },
+    {
+      "username": "EeveeMW2",
+      "messages": 16
+    },
+    {
+      "username": "cocoloco1995",
       "messages": 15
     },
     {
-      "username": "MnemosSocialandGaming",
-      "messages": 14
-    },
-    {
       "username": "Paleblood1965",
-      "messages": 12
+      "messages": 9
     },
     {
-      "username": "TheFrogNationCEO",
-      "messages": 9
+      "username": "Dipshitasaurus_Rex",
+      "messages": 6
+    },
+    {
+      "username": "Hugh_ER",
+      "messages": 4
+    },
+    {
+      "username": "ShajuoX",
+      "messages": 4
     }
   ],
   "all_time_chatters": [
     {
       "username": "Dipshitasaurus_Rex",
-      "messages": 2847
+      "messages": 2853
     },
     {
       "username": "LordBlazeWolf5285",
@@ -189,15 +189,15 @@
     },
     {
       "username": "AMGthePedoKiller",
-      "messages": 2528
+      "messages": 2553
     },
     {
       "username": "solomonsignet",
-      "messages": 2035
+      "messages": 2070
     },
     {
       "username": "Catsanddogshavefun",
-      "messages": 2005
+      "messages": 2041
     },
     {
       "username": "lashonnakennybrew4847",
@@ -209,7 +209,7 @@
     },
     {
       "username": "EeveeMW2",
-      "messages": 1680
+      "messages": 1696
     },
     {
       "username": "SharkySharkz1",
@@ -221,9 +221,9 @@
     }
   ],
   "all_time": {
-    "validated_streams": 200,
-    "total_streams": 211,
-    "total_messages": 38542,
-    "unique_chatters": 598
+    "validated_streams": 201,
+    "total_streams": 212,
+    "total_messages": 38751,
+    "unique_chatters": 602
   }
 }
