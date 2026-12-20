@@ -1,69 +1,69 @@
 {
-  "generated_at": "2026-12-19T22:38:15-06:00",
+  "generated_at": "2026-12-20T16:00:01-06:00",
   "latest_stream": {
-    "stream_id": 217,
-    "date": "2026-12-19",
-    "title": "SEPHIROTH BURNED IT ALL DOWN\u2026 \ud83d\udd25 | Final Fantasy VII Rebirth (Ep. 2)",
+    "stream_id": 218,
+    "date": "2026-12-20",
+    "title": "SEPHIROTH BURNED IT ALL DOWN\u2026 \ud83d\udd25 | Final Fantasy VII Rebirth (Ep. 2 B)",
     "game": "",
-    "duration": "1h 09m",
-    "messages": 16,
-    "unique_chatters": 6,
-    "top_chatter": "EeveeMW2"
+    "duration": "2h 53m",
+    "messages": 113,
+    "unique_chatters": 11,
+    "top_chatter": "Lark_man"
   },
   "streak_leaders": [
     {
       "username": "AMGthePedoKiller",
-      "streak": 74
+      "streak": 75
     },
     {
       "username": "StonebornHQ",
-      "streak": 10
+      "streak": 11
     },
     {
       "username": "solomonsignet",
-      "streak": 8
+      "streak": 9
     },
     {
       "username": "Dipshitasaurus_Rex",
-      "streak": 6
+      "streak": 7
     },
     {
       "username": "EeveeMW2",
-      "streak": 6
+      "streak": 7
     },
     {
       "username": "ShajuoX",
-      "streak": 6
+      "streak": 7
     },
     {
       "username": "Catsanddogshavefun",
-      "streak": 3
-    },
-    {
-      "username": "AliKhan-AK9",
-      "streak": 2
-    },
-    {
-      "username": "Gaming-wit-Icy985",
-      "streak": 2
+      "streak": 4
     },
     {
       "username": "jjpuddin",
+      "streak": 2
+    },
+    {
+      "username": "Lark_man",
+      "streak": 2
+    },
+    {
+      "username": "moonlitshadow375",
       "streak": 2
     }
   ],
   "attendance_leaders": [
     {
       "username": "AMGthePedoKiller",
-      "streams": 185
+      "streams": 186
     },
     {
       "username": "Dipshitasaurus_Rex",
-      "streams": 137
+      "streams": 138
     },
     {
       "username": "solomonsignet",
-      "streams": 106
+      "streams": 107
     },
     {
       "username": "lashonnakennybrew4847",
@@ -75,7 +75,7 @@
     },
     {
       "username": "Catsanddogshavefun",
-      "streams": 98
+      "streams": 99
     },
     {
       "username": "moonlitshadow375",
@@ -87,7 +87,7 @@
     },
     {
       "username": "StonebornHQ",
-      "streams": 92
+      "streams": 93
     },
     {
       "username": "LordBlazeWolf5285",
@@ -138,34 +138,50 @@
   ],
   "top_chatters": [
     {
-      "username": "EeveeMW2",
-      "messages": 5
+      "username": "Lark_man",
+      "messages": 32
     },
     {
-      "username": "gr4yyxd",
-      "messages": 5
+      "username": "solomonsignet",
+      "messages": 24
     },
     {
-      "username": "DominicElliot-y2b",
-      "messages": 3
+      "username": "Catsanddogshavefun",
+      "messages": 15
+    },
+    {
+      "username": "StonebornHQ",
+      "messages": 13
+    },
+    {
+      "username": "Dipshitasaurus_Rex",
+      "messages": 12
     },
     {
       "username": "AMGthePedoKiller",
-      "messages": 1
+      "messages": 6
     },
     {
-      "username": "Appolexgaming8207",
-      "messages": 1
+      "username": "Gaming-wit-Icy985",
+      "messages": 4
     },
     {
-      "username": "hollysadventures",
-      "messages": 1
+      "username": "EeveeMW2",
+      "messages": 2
+    },
+    {
+      "username": "rafaelcg-c2g",
+      "messages": 2
+    },
+    {
+      "username": "ShajuoX",
+      "messages": 2
     }
   ],
   "all_time_chatters": [
     {
       "username": "Dipshitasaurus_Rex",
-      "messages": 2923
+      "messages": 2935
     },
     {
       "username": "LordBlazeWolf5285",
@@ -173,15 +189,15 @@
     },
     {
       "username": "AMGthePedoKiller",
-      "messages": 2590
+      "messages": 2596
     },
     {
       "username": "solomonsignet",
-      "messages": 2152
+      "messages": 2176
     },
     {
       "username": "Catsanddogshavefun",
-      "messages": 2103
+      "messages": 2118
     },
     {
       "username": "lashonnakennybrew4847",
@@ -189,7 +205,7 @@
     },
     {
       "username": "EeveeMW2",
-      "messages": 1822
+      "messages": 1824
     },
     {
       "username": "moonlitshadow375",
@@ -205,9 +221,9 @@
     }
   ],
   "all_time": {
-    "validated_streams": 206,
-    "total_streams": 217,
-    "total_messages": 39479,
-    "unique_chatters": 615
+    "validated_streams": 207,
+    "total_streams": 218,
+    "total_messages": 39592,
+    "unique_chatters": 616
   }
 }
