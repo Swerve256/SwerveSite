@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-26T16:23:00-06:00",
+  "generated_at": "2026-12-26T23:55:02-06:00",
   "latest_stream": {
-    "stream_id": 222,
+    "stream_id": 223,
     "date": "2026-12-26",
-    "title": "MESSMER AT LEVEL 1 \u2014 WE WILL NOT BREAK! \ud83d\udd25 | Elden Ring DLC (Ep. 11)",
+    "title": "MESSMER AT LEVEL 1 \u2014 WE WILL NOT BREAK! \ud83d\udd25 | Elden Ring DLC (Ep. 12)",
     "game": "",
-    "duration": "3h 06m",
-    "messages": 407,
+    "duration": "2h 57m",
+    "messages": 245,
     "unique_chatters": 16,
-    "top_chatter": "solomonsignet"
+    "top_chatter": "EeveeMW2"
   },
   "streak_leaders": [
     {
@@ -36,62 +36,62 @@
       "streak": 4
     },
     {
+      "username": "bigadarknessstation",
+      "streak": 2
+    },
+    {
       "username": "LordBlazeWolf5285",
+      "streak": 2
+    },
+    {
+      "username": "ShajuoX",
       "streak": 2
     },
     {
       "username": "StonebornHQ",
       "streak": 2
-    },
-    {
-      "username": "bigadarknessstation",
-      "streak": 1
-    },
-    {
-      "username": "Gamingawesomeness121",
-      "streak": 1
     }
   ],
   "attendance_leaders": [
     {
       "username": "AMGthePedoKiller",
-      "streams": 190
+      "streams": 191
     },
     {
       "username": "Dipshitasaurus_Rex",
-      "streams": 142
+      "streams": 143
     },
     {
       "username": "solomonsignet",
-      "streams": 111
+      "streams": 112
     },
     {
       "username": "Catsanddogshavefun",
-      "streams": 103
+      "streams": 104
     },
     {
       "username": "lashonnakennybrew4847",
       "streams": 103
     },
     {
+      "username": "moonlitshadow375",
+      "streams": 101
+    },
+    {
       "username": "vinitovincenzo",
       "streams": 101
     },
     {
-      "username": "moonlitshadow375",
-      "streams": 100
-    },
-    {
       "username": "AliKhan-AK9",
-      "streams": 97
+      "streams": 98
     },
     {
       "username": "StonebornHQ",
-      "streams": 96
+      "streams": 97
     },
     {
       "username": "LordBlazeWolf5285",
-      "streams": 92
+      "streams": 93
     }
   ],
   "watchtime_leaders": [
@@ -138,82 +138,82 @@
   ],
   "top_chatters": [
     {
-      "username": "solomonsignet",
-      "messages": 107
-    },
-    {
-      "username": "SharkySharkz1",
-      "messages": 94
-    },
-    {
       "username": "EeveeMW2",
-      "messages": 40
+      "messages": 47
     },
     {
       "username": "Catsanddogshavefun",
-      "messages": 36
+      "messages": 39
     },
     {
       "username": "LordBlazeWolf5285",
-      "messages": 36
+      "messages": 33
     },
     {
       "username": "AMGthePedoKiller",
-      "messages": 28
+      "messages": 24
+    },
+    {
+      "username": "solomonsignet",
+      "messages": 15
     },
     {
       "username": "AliKhan-AK9",
-      "messages": 20
+      "messages": 14
     },
     {
-      "username": "Schmaus1975",
-      "messages": 12
-    },
-    {
-      "username": "Stefi793",
+      "username": "StonebornHQ",
       "messages": 11
     },
     {
-      "username": "Dipshitasaurus_Rex",
+      "username": "bigadarknessstation",
       "messages": 9
+    },
+    {
+      "username": "SharkySharkz1",
+      "messages": 9
+    },
+    {
+      "username": "moonlitshadow375",
+      "messages": 8
     }
   ],
   "all_time_chatters": [
     {
       "username": "Dipshitasaurus_Rex",
-      "messages": 2971
+      "messages": 2976
     },
     {
       "username": "LordBlazeWolf5285",
-      "messages": 2840
+      "messages": 2873
     },
     {
       "username": "AMGthePedoKiller",
-      "messages": 2644
+      "messages": 2668
     },
     {
       "username": "solomonsignet",
-      "messages": 2353
+      "messages": 2368
     },
     {
       "username": "Catsanddogshavefun",
-      "messages": 2192
+      "messages": 2231
+    },
+    {
+      "username": "EeveeMW2",
+      "messages": 2004
     },
     {
       "username": "lashonnakennybrew4847",
       "messages": 1962
     },
     {
-      "username": "EeveeMW2",
-      "messages": 1957
-    },
-    {
       "username": "moonlitshadow375",
-      "messages": 1784
+      "messages": 1792
     },
     {
       "username": "SharkySharkz1",
-      "messages": 1649
+      "messages": 1658
     },
     {
       "username": "JAYDONDO",
@@ -221,9 +221,9 @@
     }
   ],
   "all_time": {
-    "validated_streams": 211,
-    "total_streams": 222,
-    "total_messages": 40576,
-    "unique_chatters": 626
+    "validated_streams": 212,
+    "total_streams": 223,
+    "total_messages": 40815,
+    "unique_chatters": 627
   }
 }
