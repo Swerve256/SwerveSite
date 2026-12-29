@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-28T12:04:13-06:00",
+  "generated_at": "2026-12-28T18:21:51-06:00",
   "latest_stream": {
-    "stream_id": 225,
+    "stream_id": 226,
     "date": "2026-12-28",
-    "title": "MESSMER AT LEVEL 1 \u2014 THIS IS WHY WE NEVER GIVE UP! \ud83d\udd25 | Elden Ring DLC (Ep. 14)",
+    "title": "WHAT'S WAITING BEYOND THE MINES?! \u2694\ufe0f | Final Fantasy VII Rebirth (Ep. 4)",
     "game": "",
-    "duration": "53m",
-    "messages": 45,
-    "unique_chatters": 9,
+    "duration": "1h 11m",
+    "messages": 80,
+    "unique_chatters": 8,
     "top_chatter": "EeveeMW2"
   },
   "streak_leaders": [
     {
       "username": "AMGthePedoKiller",
-      "streak": 80
+      "streak": 81
     },
     {
       "username": "solomonsignet",
-      "streak": 14
+      "streak": 15
     },
     {
       "username": "Dipshitasaurus_Rex",
@@ -55,7 +55,7 @@
   "attendance_leaders": [
     {
       "username": "AMGthePedoKiller",
-      "streams": 192
+      "streams": 193
     },
     {
       "username": "Dipshitasaurus_Rex",
@@ -63,7 +63,7 @@
     },
     {
       "username": "solomonsignet",
-      "streams": 113
+      "streams": 114
     },
     {
       "username": "Catsanddogshavefun",
@@ -139,34 +139,34 @@
   "top_chatters": [
     {
       "username": "EeveeMW2",
-      "messages": 23
+      "messages": 27
     },
     {
-      "username": "Dipshitasaurus_Rex",
-      "messages": 7
+      "username": "solomonsignet",
+      "messages": 15
     },
     {
-      "username": "byron-benjaminvanegmond1708",
+      "username": "FoxevexnGames",
+      "messages": 13
+    },
+    {
+      "username": "k949walla",
+      "messages": 10
+    },
+    {
+      "username": "Lark_man",
+      "messages": 10
+    },
+    {
+      "username": "DominicR-v7p",
       "messages": 3
     },
     {
-      "username": "ShajuoX",
-      "messages": 3
-    },
-    {
-      "username": "StonebornHQ",
-      "messages": 3
-    },
-    {
-      "username": "vaklet",
-      "messages": 2
-    },
-    {
-      "username": "Icequeencastle2",
+      "username": "AMGthePedoKiller",
       "messages": 1
     },
     {
-      "username": "nikhilthakur8363",
+      "username": "John_cross1337",
       "messages": 1
     }
   ],
@@ -181,11 +181,11 @@
     },
     {
       "username": "AMGthePedoKiller",
-      "messages": 2673
+      "messages": 2674
     },
     {
       "username": "solomonsignet",
-      "messages": 2375
+      "messages": 2390
     },
     {
       "username": "Catsanddogshavefun",
@@ -193,7 +193,7 @@
     },
     {
       "username": "EeveeMW2",
-      "messages": 2032
+      "messages": 2059
     },
     {
       "username": "lashonnakennybrew4847",
@@ -213,9 +213,9 @@
     }
   ],
   "all_time": {
-    "validated_streams": 214,
-    "total_streams": 225,
-    "total_messages": 41030,
-    "unique_chatters": 630
+    "validated_streams": 215,
+    "total_streams": 226,
+    "total_messages": 41110,
+    "unique_chatters": 632
   }
 }
