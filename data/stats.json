@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-30T16:47:48-06:00",
+  "generated_at": "2026-12-31T00:03:57-06:00",
   "latest_stream": {
-    "stream_id": 232,
+    "stream_id": 233,
     "date": "2026-12-30",
-    "title": "SOULS PLAYER TRIES PRAGMATA FOR THE FIRST TIME! \ud83d\udc80 | Ep. 1",
+    "title": "4 AGAINST 1?! \ud83d\udc80 The Black Rabbit Brotherhood | Lies of P (Ep. 5)",
     "game": "",
-    "duration": "2h 50m",
-    "messages": 168,
-    "unique_chatters": 14,
-    "top_chatter": "SharkySharkz1"
+    "duration": "4h 06m",
+    "messages": 279,
+    "unique_chatters": 11,
+    "top_chatter": "moonlitshadow375"
   },
   "streak_leaders": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "username": "EeveeMW2",
-      "streak": 14
+      "streak": 15
     },
     {
       "username": "Catsanddogshavefun",
@@ -55,31 +55,31 @@
   "attendance_leaders": [
     {
       "username": "AMGthePedoKiller",
-      "streams": 199
+      "streams": 200
     },
     {
       "username": "Dipshitasaurus_Rex",
-      "streams": 149
+      "streams": 150
     },
     {
       "username": "solomonsignet",
-      "streams": 119
+      "streams": 120
     },
     {
       "username": "Catsanddogshavefun",
-      "streams": 109
+      "streams": 110
     },
     {
       "username": "lashonnakennybrew4847",
-      "streams": 105
+      "streams": 106
     },
     {
       "username": "moonlitshadow375",
-      "streams": 105
+      "streams": 106
     },
     {
       "username": "StonebornHQ",
-      "streams": 104
+      "streams": 105
     },
     {
       "username": "vinitovincenzo",
@@ -87,7 +87,7 @@
     },
     {
       "username": "AliKhan-AK9",
-      "streams": 100
+      "streams": 101
     },
     {
       "username": "LordBlazeWolf5285",
@@ -138,50 +138,50 @@
   ],
   "top_chatters": [
     {
-      "username": "SharkySharkz1",
-      "messages": 40
-    },
-    {
       "username": "moonlitshadow375",
-      "messages": 32
+      "messages": 111
     },
     {
-      "username": "LordBlazeWolf5285",
+      "username": "SharkySharkz1",
+      "messages": 31
+    },
+    {
+      "username": "solomonsignet",
+      "messages": 31
+    },
+    {
+      "username": "Catsanddogshavefun",
+      "messages": 26
+    },
+    {
+      "username": "StonebornHQ",
       "messages": 22
     },
     {
-      "username": "Schmaus1975",
-      "messages": 17
+      "username": "AliKhan-AK9",
+      "messages": 20
     },
     {
-      "username": "AMGthePedoKiller",
-      "messages": 11
-    },
-    {
-      "username": "Gaming-wit-Icy985",
-      "messages": 9
-    },
-    {
-      "username": "Glimmerglossofficial",
-      "messages": 9
+      "username": "EeveeMW2",
+      "messages": 14
     },
     {
       "username": "Dipshitasaurus_Rex",
-      "messages": 8
-    },
-    {
-      "username": "vinitovincenzo",
-      "messages": 8
+      "messages": 9
     },
     {
       "username": "lashonnakennybrew4847",
-      "messages": 3
+      "messages": 9
+    },
+    {
+      "username": "AMGthePedoKiller",
+      "messages": 5
     }
   ],
   "all_time_chatters": [
     {
       "username": "Dipshitasaurus_Rex",
-      "messages": 3079
+      "messages": 3088
     },
     {
       "username": "LordBlazeWolf5285",
@@ -189,31 +189,31 @@
     },
     {
       "username": "AMGthePedoKiller",
-      "messages": 2745
+      "messages": 2750
     },
     {
       "username": "solomonsignet",
-      "messages": 2457
+      "messages": 2488
     },
     {
       "username": "Catsanddogshavefun",
-      "messages": 2303
+      "messages": 2329
     },
     {
       "username": "EeveeMW2",
-      "messages": 2080
-    },
-    {
-      "username": "lashonnakennybrew4847",
-      "messages": 1967
+      "messages": 2094
     },
     {
       "username": "moonlitshadow375",
-      "messages": 1943
+      "messages": 2054
+    },
+    {
+      "username": "lashonnakennybrew4847",
+      "messages": 1976
     },
     {
       "username": "SharkySharkz1",
-      "messages": 1837
+      "messages": 1868
     },
     {
       "username": "JAYDONDO",
@@ -221,9 +221,9 @@
     }
   ],
   "all_time": {
-    "validated_streams": 221,
-    "total_streams": 232,
-    "total_messages": 42103,
+    "validated_streams": 222,
+    "total_streams": 233,
+    "total_messages": 42381,
     "unique_chatters": 641
   }
 }
